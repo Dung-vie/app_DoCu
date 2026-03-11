@@ -9,7 +9,7 @@ Người dùng có thể:
 - Quản lý hồ sơ cá nhân
 - Tham gia cộng đồng mua bán và trao đổi trực tiếp trong app qua chat
 - Nhận gợi ý sản phẩm dựa trên hành vi
-- Bình luận và đánh giá sản phẩm để nâng cao chất lượng ứng dụng
+- Bình luận, đánh giá sản phẩm 
 
 ## Các chức năng:
 - Đăng nhập, đăng ký, quên mật khẩu  
